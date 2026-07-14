@@ -1,5 +1,5 @@
 ARG NODE_IMAGE=docker.io/library/node:24-alpine
-ARG BCI_IMAGE=registry.suse.com/bci/bci-base:15.7
+ARG BCI_IMAGE=registry.suse.com/bci/bci-base:16.0
 
 FROM --platform=$BUILDPLATFORM ${NODE_IMAGE} AS builder
 RUN apk add --no-cache make git bash
